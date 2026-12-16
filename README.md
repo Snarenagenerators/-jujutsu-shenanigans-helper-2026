@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=7B2FBE&center=true&vCenter=true&width=1100&height=130&lines=JUJUTSU+SHENANIGANS+SCRIPT+2026;ESP+%7C+AIMBOT+%7C+GOD+MODE;DOMAIN+EXPANSION" alt="Jujutsu Shenanigans Script 2026" />
 
 <br/>
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b293b485-3439-425d-a128-013b52d07cb6" />
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-7B2FBE?style=for-the-badge&labelColor=0D0D0D" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-0D0D0D?style=for-the-badge&labelColor=7B2FBE" />
